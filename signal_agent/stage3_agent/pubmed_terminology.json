@@ -1,0 +1,155 @@
+{
+  "version": "reviewed-search-expansion-v2",
+  "provenance": "Researcher-supplied Stage 3 review examples, plus development codes and abbreviations added by the assistant (marked curated_by) for trial-intervention matching and PubMed recall; retrieval expansion only, not clinical synonym equivalence",
+  "drugs": {
+    "CILTACABTAGENE AUTOLEUCEL": [
+      {
+        "term": "CARVYKTI",
+        "relationship": "brand_name"
+      },
+      {
+        "term": "cilta-cel",
+        "relationship": "abbreviation",
+        "curated_by": "assistant; verify"
+      },
+      {
+        "term": "JNJ-68284528",
+        "relationship": "development_code",
+        "curated_by": "assistant; verify"
+      },
+      {
+        "term": "JNJ-4528",
+        "relationship": "development_code",
+        "curated_by": "assistant; verify"
+      },
+      {
+        "term": "LCAR-B38M",
+        "relationship": "development_code",
+        "curated_by": "assistant; verify"
+      }
+    ],
+    "IDECABTAGENE VICLEUCEL": [
+      {
+        "term": "ide-cel",
+        "relationship": "abbreviation",
+        "curated_by": "assistant; verify"
+      },
+      {
+        "term": "bb2121",
+        "relationship": "development_code",
+        "curated_by": "assistant; verify"
+      }
+    ],
+    "DARATUMUMAB": [
+      {
+        "term": "Dara-SC",
+        "relationship": "abbreviation",
+        "curated_by": "assistant; verify"
+      },
+      {
+        "term": "JNJ-54767414",
+        "relationship": "development_code",
+        "curated_by": "assistant; verify"
+      },
+      {
+        "term": "HuMax-CD38",
+        "relationship": "development_code",
+        "curated_by": "assistant; verify"
+      }
+    ],
+    "ISATUXIMAB": [
+      {
+        "term": "SAR650984",
+        "relationship": "development_code",
+        "curated_by": "assistant; verify"
+      }
+    ],
+    "ELOTUZUMAB": [
+      {
+        "term": "HuLuc63",
+        "relationship": "development_code",
+        "curated_by": "assistant; verify"
+      },
+      {
+        "term": "BMS-901608",
+        "relationship": "development_code",
+        "curated_by": "assistant; verify"
+      }
+    ],
+    "TECLISTAMAB": [
+      {
+        "term": "JNJ-64007957",
+        "relationship": "development_code",
+        "curated_by": "assistant; verify"
+      }
+    ],
+    "ELRANATAMAB": [
+      {
+        "term": "PF-06863135",
+        "relationship": "development_code",
+        "curated_by": "assistant; verify"
+      }
+    ],
+    "TALQUETAMAB": [
+      {
+        "term": "JNJ-64407564",
+        "relationship": "development_code",
+        "curated_by": "assistant; verify"
+      }
+    ],
+    "SELINEXOR": [
+      {
+        "term": "KPT-330",
+        "relationship": "development_code",
+        "curated_by": "assistant; verify"
+      }
+    ],
+    "IXAZOMIB": [
+      {
+        "term": "MLN9708",
+        "relationship": "development_code",
+        "curated_by": "assistant; verify"
+      }
+    ],
+    "CARFILZOMIB": [
+      {
+        "term": "PR-171",
+        "relationship": "development_code",
+        "curated_by": "assistant; verify"
+      }
+    ],
+    "BORTEZOMIB": [
+      {
+        "term": "PS-341",
+        "relationship": "development_code",
+        "curated_by": "assistant; verify"
+      }
+    ],
+    "POMALIDOMIDE": [
+      {
+        "term": "CC-4047",
+        "relationship": "development_code",
+        "curated_by": "assistant; verify"
+      }
+    ],
+    "LENALIDOMIDE": [
+      {
+        "term": "CC-5013",
+        "relationship": "development_code",
+        "curated_by": "assistant; verify"
+      }
+    ]
+  },
+  "reactions": {
+    "HEMOPHAGOCYTIC LYMPHOHISTIOCYTOSIS": [
+      {
+        "term": "HLH",
+        "relationship": "abbreviation"
+      },
+      {
+        "term": "macrophage activation syndrome",
+        "relationship": "related_clinical_concept"
+      }
+    ]
+  }
+}
